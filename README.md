@@ -18,13 +18,12 @@ wildfire-early-warning-prediction/
 ├─ scripts/
 │  └─ score.py
 ├─ models/
-│  └─ model_histgb_final.joblib       
+│  └─ model_histgb_final_20251025_150420.joblib       
 ├─ outputs/
 │  ├─ pr_curve_final.png
 │  ├─ precision_at_10_final.png
 │  └─ calibration_final.png
-├─ data/
-│  └─ sample_features.csv            
+├─ data/                          (add your own features CSV here)
 ├─ requirements.txt
 ├─ .gitignore
 ├─ README.md
@@ -53,7 +52,7 @@ The `.joblib` file is committed under `models/`.
    python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
    pip install -r requirements.txt
    mkdir -p outputs
-   python scripts/score.py --model models/model_histgb_final.joblib --features data/sample_features.csv --out outputs/scored.csv
+   python scripts/score.py --model models/model_histgb_final_20251025_150420.joblib --features data/sample_features.csv --out outputs/scored.csv
    ```
 5. What you get:
    A ranked CSV at outputs/scored.csv with a new RISK column (higher = higher wildfire risk).
